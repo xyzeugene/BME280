@@ -1,14 +1,38 @@
-このリポジトリの内容は https://github.com/SWITCHSCIENCE/samplecodes に移動しました。
-これ以降、コードのアップデートがある場合は、移動先のみ行う予定です。
+# Sharp EL-1801 Calculator Emulation
 
-# BME280
+This is a Lazarus/Free Pascal project that emulates the Sharp EL-1801 10-key printing calculator.
 
-BME280 is environmental sensor that makes Bosch Sensortec. It can sense pressure, humidity and temperature.  
-[http://www.bosch-sensortec.com/en/homepage/products_3/environmental_sensors_1/bme280/bme280_1](http://www.bosch-sensortec.com/en/homepage/products_3/environmental_sensors_1/bme280/bme280_1)
+## Features
 
-## How to use
-[BME280搭載　温湿度・気圧センサモジュールの使い方](http://trac.switch-science.com/wiki/BME280) (Japanese)
+- **10-key Layout**: Standard keyboard layout for professional calculations.
+- **12-digit Display**: Accurate representation of the fluorescent display.
+- **Tape Output**: Digital emulation of the paper roll (Tape).
+- **Special Functions**:
+  - Cost, Sell, Margin calculations.
+  - Tax+ and Tax- functions.
+  - Memory functions (M+, M-, RM/CM).
+  - Grand Total (GT) support.
+  - Rounding selector (Up, 5/4, Down).
+  - Decimal selector (F, 6, 3, 2, 1, 0, Add Mode).
 
-## Buy
-[BME280搭載　温湿度・気圧センサモジュール](https://www.switch-science.com/catalog/2236/) for Japan  
-[BME280 Temperature/Humidity/Barometric Pressure Sensor Breakout](https://international.switch-science.com/catalog/2236/) for Worldwide.
+## How to Build
+
+1. Install [Lazarus IDE](https://www.lazarus-ide.org/).
+2. Open `SharpEL1801.lpi` in Lazarus.
+3. Press `F9` or select `Run > Build` to compile.
+
+## Project Structure
+
+- `SharpEL1801.lpi`: Lazarus Project Information.
+- `SharpEL1801.lpr`: Main program source.
+- `MainForm.pas` / `.lfm`: Main form UI and event handling.
+- `CalculatorLogic.pas`: Core calculator logic (separated for testability).
+- `TestCalculatorLogic.pas`: Unit tests for the calculator logic.
+
+## Testing
+
+To run the unit tests:
+```bash
+fpc TestCalculatorLogic.pas
+./TestCalculatorLogic
+```

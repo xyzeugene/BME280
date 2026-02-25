@@ -1,0 +1,360 @@
+object FrmMain: TFrmMain
+  Left = 330
+  Height = 620
+  Top = 150
+  Width = 400
+  Caption = 'Sharp EL-1801 Emulation'
+  ClientHeight = 600
+  ClientWidth = 400
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  LCLVersion = '2.2.0.4'
+  object DispMain: TEdit
+    Left = 10
+    Height = 40
+    Top = 160
+    Width = 380
+    Alignment = taRightJustify
+    Font.CharSet = ANSI_CHARSET
+    Font.Height = -27
+    Font.Name = 'Courier New'
+    Font.Pitch = fpFixed
+    Font.Quality = fqDraft
+    Font.Style = [fsBold]
+    ParentFont = False
+    ReadOnly = True
+    TabOrder = 0
+    Text = '0'
+  end
+  object MemoTape: TMemo
+    Left = 10
+    Height = 140
+    Top = 10
+    Width = 380
+    Alignment = taRightJustify
+    Font.CharSet = ANSI_CHARSET
+    Font.Height = -13
+    Font.Name = 'Courier New'
+    Font.Pitch = fpFixed
+    Font.Quality = fqDraft
+    ParentFont = False
+    ReadOnly = True
+    ScrollBars = ssVertical
+    TabOrder = 1
+  end
+  object Btn7: TButton
+    Left = 10
+    Height = 40
+    Top = 320
+    Width = 60
+    Caption = '7'
+    OnClick = BtnDigitClick
+    TabOrder = 2
+  end
+  object Btn8: TButton
+    Left = 80
+    Height = 40
+    Top = 320
+    Width = 60
+    Caption = '8'
+    OnClick = BtnDigitClick
+    TabOrder = 3
+  end
+  object Btn9: TButton
+    Left = 150
+    Height = 40
+    Top = 320
+    Width = 60
+    Caption = '9'
+    OnClick = BtnDigitClick
+    TabOrder = 4
+  end
+  object BtnDiv: TButton
+    Left = 220
+    Height = 40
+    Top = 320
+    Width = 60
+    Caption = '/'
+    OnClick = BtnDivClick
+    TabOrder = 5
+  end
+  object Btn4: TButton
+    Left = 10
+    Height = 40
+    Top = 370
+    Width = 60
+    Caption = '4'
+    OnClick = BtnDigitClick
+    TabOrder = 6
+  end
+  object Btn5: TButton
+    Left = 80
+    Height = 40
+    Top = 370
+    Width = 60
+    Caption = '5'
+    OnClick = BtnDigitClick
+    TabOrder = 7
+  end
+  object Btn6: TButton
+    Left = 150
+    Height = 40
+    Top = 370
+    Width = 60
+    Caption = '6'
+    OnClick = BtnDigitClick
+    TabOrder = 8
+  end
+  object BtnMul: TButton
+    Left = 220
+    Height = 40
+    Top = 370
+    Width = 60
+    Caption = '*'
+    OnClick = BtnMulClick
+    TabOrder = 9
+  end
+  object Btn1: TButton
+    Left = 10
+    Height = 40
+    Top = 420
+    Width = 60
+    Caption = '1'
+    OnClick = BtnDigitClick
+    TabOrder = 10
+  end
+  object Btn2: TButton
+    Left = 80
+    Height = 40
+    Top = 420
+    Width = 60
+    Caption = '2'
+    OnClick = BtnDigitClick
+    TabOrder = 11
+  end
+  object Btn3: TButton
+    Left = 150
+    Height = 40
+    Top = 420
+    Width = 60
+    Caption = '3'
+    OnClick = BtnDigitClick
+    TabOrder = 12
+  end
+  object BtnSub: TButton
+    Left = 220
+    Height = 40
+    Top = 420
+    Width = 60
+    Caption = '-'
+    OnClick = BtnSubClick
+    TabOrder = 13
+  end
+  object Btn0: TButton
+    Left = 10
+    Height = 40
+    Top = 470
+    Width = 60
+    Caption = '0'
+    OnClick = BtnDigitClick
+    TabOrder = 14
+  end
+  object Btn00: TButton
+    Left = 80
+    Height = 40
+    Top = 470
+    Width = 60
+    Caption = '00'
+    OnClick = BtnDigitClick
+    TabOrder = 15
+  end
+  object BtnDot: TButton
+    Left = 150
+    Height = 40
+    Top = 470
+    Width = 60
+    Caption = '.'
+    OnClick = BtnDotClick
+    TabOrder = 16
+  end
+  object BtnAdd: TButton
+    Left = 220
+    Height = 90
+    Top = 470
+    Width = 60
+    Caption = '+'
+    OnClick = BtnAddClick
+    TabOrder = 17
+  end
+  object BtnEqual: TButton
+    Left = 290
+    Height = 90
+    Top = 470
+    Width = 60
+    Caption = '='
+    OnClick = BtnEqualClick
+    TabOrder = 18
+  end
+  object BtnTotal: TButton
+    Left = 290
+    Height = 40
+    Top = 420
+    Width = 60
+    Caption = '*'
+    OnClick = BtnTotalClick
+    TabOrder = 19
+  end
+  object BtnSubtotal: TButton
+    Left = 290
+    Height = 40
+    Top = 370
+    Width = 60
+    Caption = '<>'
+    OnClick = BtnSubtotalClick
+    TabOrder = 20
+  end
+  object BtnClear: TButton
+    Left = 290
+    Height = 40
+    Top = 320
+    Width = 60
+    Caption = 'C'
+    OnClick = BtnClearClick
+    TabOrder = 21
+  end
+  object BtnTaxPlus: TButton
+    Left = 10
+    Height = 40
+    Top = 210
+    Width = 70
+    Caption = 'TAX+'
+    OnClick = BtnTaxPlusClick
+    TabOrder = 22
+  end
+  object BtnTaxMinus: TButton
+    Left = 90
+    Height = 40
+    Top = 210
+    Width = 70
+    Caption = 'TAX-'
+    OnClick = BtnTaxMinusClick
+    TabOrder = 23
+  end
+  object BtnCost: TButton
+    Left = 10
+    Height = 40
+    Top = 260
+    Width = 70
+    Caption = 'COST'
+    OnClick = BtnCostClick
+    TabOrder = 24
+  end
+  object BtnSell: TButton
+    Left = 90
+    Height = 40
+    Top = 260
+    Width = 70
+    Caption = 'SELL'
+    OnClick = BtnSellClick
+    TabOrder = 25
+  end
+  object BtnMargin: TButton
+    Left = 170
+    Height = 40
+    Top = 260
+    Width = 70
+    Caption = 'MARGIN'
+    OnClick = BtnMarginClick
+    TabOrder = 26
+  end
+  object BtnMAdd: TButton
+    Left = 250
+    Height = 40
+    Top = 210
+    Width = 60
+    Caption = 'M+'
+    OnClick = BtnMAddClick
+    TabOrder = 27
+  end
+  object BtnMSub: TButton
+    Left = 320
+    Height = 40
+    Top = 210
+    Width = 60
+    Caption = 'M-'
+    OnClick = BtnMSubClick
+    TabOrder = 28
+  end
+  object BtnRMCM: TButton
+    Left = 250
+    Height = 40
+    Top = 260
+    Width = 60
+    Caption = 'RM/CM'
+    OnClick = BtnRMCMClick
+    TabOrder = 29
+  end
+  object BtnGT: TButton
+    Left = 320
+    Height = 40
+    Top = 260
+    Width = 60
+    Caption = 'GT'
+    OnClick = BtnGTClick
+    TabOrder = 30
+  end
+  object RGDecimal: TRadioGroup
+    Left = 10
+    Height = 45
+    Top = 560
+    Width = 380
+    AutoFill = True
+    Caption = 'Decimal'
+    ChildSizing.LeftRightSpacing = 6
+    ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+    ChildSizing.EnlargeVertical = crsHomogenousChildResize
+    ChildSizing.ShrinkHorizontal = crsScaleChilds
+    ChildSizing.ShrinkVertical = crsScaleChilds
+    ChildSizing.Layout = cclLeftToRightThenTopToBottom
+    ChildSizing.ControlsPerLine = 7
+    ClientHeight = 25
+    ClientWidth = 376
+    Columns = 7
+    Items.Strings = (
+      'F'
+      '6'
+      '3'
+      '2'
+      '1'
+      '0'
+      'A'
+    )
+    OnSelectionChanged = RGDecimalSelectionChanged
+    TabOrder = 31
+  end
+  object RGRounding: TRadioGroup
+    Left = 10
+    Height = 45
+    Top = 510
+    Width = 380
+    AutoFill = True
+    Caption = 'Rounding'
+    ChildSizing.LeftRightSpacing = 6
+    ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+    ChildSizing.EnlargeVertical = crsHomogenousChildResize
+    ChildSizing.ShrinkHorizontal = crsScaleChilds
+    ChildSizing.ShrinkVertical = crsScaleChilds
+    ChildSizing.Layout = cclLeftToRightThenTopToBottom
+    ChildSizing.ControlsPerLine = 3
+    ClientHeight = 25
+    ClientWidth = 376
+    Columns = 3
+    Items.Strings = (
+      'UP'
+      '5/4'
+      'DN'
+    )
+    OnSelectionChanged = RGRoundingSelectionChanged
+    TabOrder = 32
+  end
+end
